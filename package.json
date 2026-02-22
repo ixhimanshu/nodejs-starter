@@ -1,0 +1,13 @@
+{
+  "name": "picoclaw",
+  "version": "1.0.0",
+  "description": "Simple Node starter app",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
